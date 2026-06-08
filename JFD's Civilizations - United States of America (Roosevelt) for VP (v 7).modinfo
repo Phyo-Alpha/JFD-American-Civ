@@ -1,0 +1,200 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Mod id="c118bb07-4305-4fe1-a47a-e050da421cb6" version="7">
+  <Properties>
+    <Name>JFD's Civilizations - United States of America (Roosevelt) for VP</Name>
+    <Teaser>[ICON_BULLET]Adds the [COLOR_POSITIVE_TEXT]the United States of America[ENDCOLOR] with Franklin D. Roosevelt to the game.[NEWLINE][ICON_BULLET]Requires the [COLOR_POSITIVE_TEXT]20/05/18[ENDCOLOR] version or newer of Vox Populi.</Teaser>
+    <Description>------------------------------------[NEWLINE]CIVILIZATION: AMERICA[NEWLINE]LEADER: ROOSEVELT[NEWLINE][NEWLINE]TRAIT: THE NEW DEAL[NEWLINE]Gain [ICON_GREAT_MERCHANT] Great Merchant, [ICON_GREAT_ENGINEER] Great Engineer, and [ICON_GREAT_SCIENTIST] Great Scientist points in the [ICON_CAPITAL] Capital when unlocking a Policy. +1 [ICON_CULTURE] Culture and the appropriate yield in all Cities for each Academy, Town, or Manufactory constructed.[NEWLINE][NEWLINE]UNIQUE BUILDING: ASSEMBLY PLANT (FACTORY)[NEWLINE]The Assembly Plant is the unique replacement for the Factory for Roosevelt which does not require Coal. In addition to the regular production boosts provided by the Factory, the Assembly Plant increases yields from Specialists, and grants an additional +25% Military Unit [ICON_PRODUCTION] Production. All Land Units also gain a promotion that increases their [ICON_STRENGTH] Defense and Movement whilst embarked. When you produce a Unit in the city with an Assembly Plant, Gold is generated, allowing you to invest in Buildings.[NEWLINE][NEWLINE]UNIQUE UNIT: MUSTANG (FIGHTER)[NEWLINE]Replacement for the Fighter which has longer range and gains more experience than normal. Only the Americans may build it.</Description>
+    <Authors>JFD, Janboruta, Leugi</Authors>
+    <SpecialThanks>TheLaughingCat2, DonStamos</SpecialThanks>
+    <HideSetupGame>0</HideSetupGame>
+    <AffectsSavedGames>1</AffectsSavedGames>
+    <MinCompatibleSaveVersion>0</MinCompatibleSaveVersion>
+    <SupportsSinglePlayer>1</SupportsSinglePlayer>
+    <SupportsMultiplayer>1</SupportsMultiplayer>
+    <SupportsHotSeat>1</SupportsHotSeat>
+    <SupportsMac>1</SupportsMac>
+    <ReloadAudioSystem>1</ReloadAudioSystem>
+    <ReloadLandmarkSystem>0</ReloadLandmarkSystem>
+    <ReloadStrategicViewSystem>1</ReloadStrategicViewSystem>
+    <ReloadUnitSystem>1</ReloadUnitSystem>
+  </Properties>
+  <Dependencies>
+    <Dlc id="6DA07636-4123-4018-B643-6575B4EC336B" minversion="0" maxversion="999" />
+    <Mod id="8411a7a8-dad3-4622-a18e-fcc18324c799" minversion="0" maxversion="999" title="(2) Community Balance Overhaul" />
+  </Dependencies>
+  <References>
+    <Mod id="259c3593-34dd-4fdd-bd7d-8ed67cc0797c" minversion="0" maxversion="999" title="More Unique Components for VP" />
+    <Mod id="36e88483-48fe-4545-b85f-bafc50dde315" minversion="0" maxversion="999" title="Yet (not) Another Earth Maps Pack" />
+    <Mod id="7fdd72a5-d4ae-441c-bc4e-2e3d2a26cff4" minversion="0" maxversion="999" title="Ethnic Units" />
+    <Mod id="d60c32bd-6826-4ca3-8161-2e37ebab5883" minversion="0" maxversion="999" title="Protestant Denominations" />
+    <Mod id="2f0b6cd7-3bf5-4197-96f6-96c00787ef18" minversion="0" maxversion="999" title="Christianity Merge" />
+    <Mod id="6bc3cb6e-a697-491e-9347-5e3e02640f00" minversion="0" maxversion="999" title="Historical Religions Edit" />
+    <Mod id="8c101299-95c5-4b28-b7ed-4e0f774857ef" minversion="0" maxversion="999" title="Historical Religions" />
+    <Mod id="31a31d1c-b9d7-45e1-842c-23232d66cd47" minversion="0" maxversion="999" title="JFD's Cultural Diversity (Core)" />
+    <Mod id="eea66053-7579-481a-bb8d-2f3959b59974" minversion="0" maxversion="999" title="JFD’s Piety &amp; Prestige" />
+    <Mod id="8670da15-d435-44ea-9758-7438cb321411" minversion="0" maxversion="999" title="R.E.D. Modpack" />
+    <Mod id="43868e8d-de88-48a1-a8d9-ce144e07f5e0" minversion="0" maxversion="999" title="JFD's Exploration Continued Expanded" />
+    <Mod id="f491c7e6-2042-488a-a4fa-d032b09b758c" minversion="0" maxversion="999" title="Strategic Resource Mod for Vox Populi" />
+    <Mod id="aac69968-af9e-49bd-a40f-88cc5f63949f" minversion="0" maxversion="999" title="Unique Unit Line" />
+    <Mod id="ef8387f0-b053-4c84-90ce-c3c5cb21a580" minversion="0" maxversion="999" title="(7) Community Events" />
+    <Mod id="e569b799-91d5-4360-b407-be5146fcec32" minversion="0" maxversion="999" title="(8) Events and Decisions (CBO)" />
+    <Mod id="f491c7e6-2042-488a-a4fa-d032b09b758c" minversion="0" maxversion="999" title="Strategic Resource Mod for Vox Populi" />
+  </References>
+  <Blocks>
+    <Mod id="5ec025ba-0f14-46f8-8f01-375dfaf7d027" minversion="0" maxversion="999" title="JFD's The United States of America (Roosevelt)" />
+    <Mod id="1f941088-b185-4159-865c-472df81247b2" minversion="0" maxversion="999" title="Events and Decisions" />
+  </Blocks>
+  <Files>
+    <File md5="C155B34E5888980A6B9BE3BE5A08DBD0" import="1">Art/Diplomacy/Roosevelt_diplo.dds</File>
+    <File md5="0BA67FA7FB35A31345D24FF0DC8DCF98" import="1">Art/Diplomacy/Roosevelt_Scene.xml</File>
+    <File md5="9309774C33232FFC6E47E09F56BDD3C5" import="1">Art/Animations/edited_aim_attack_city_to_run.dge</File>
+    <File md5="FA9CE373BB700CFCD8F0FA3A955B1E69" import="1">Art/Animations/edited_aim_attack_to_run_graph.dge</File>
+    <File md5="BA4F6AEB27527AB47CC284B27C8288A8" import="1">Art/Animations/edited_aim_bombard_defend_loop_graph.dge</File>
+    <File md5="933E4A224EFE615D537517EFE06B34BC" import="1">Art/Animations/edited_aim_civilian_activate_captured.dge</File>
+    <File md5="87476FD4384999BCCBF43AEEF9B3A652" import="1">Art/Animations/edited_aim_civilian_death_final.dge</File>
+    <File md5="9AB143ED19D8B61A7794C90D5D65EE97" import="1">Art/Animations/edited_aim_civilian_enter_bombard_defend.dge</File>
+    <File md5="7BCAF33AE57FA6E4F56F767E1799955E" import="1">Art/Animations/edited_aim_civilian_state_01.fsmxml</File>
+    <File md5="CD02EC91E73F396297C2B3434A8BA034" import="1">Art/Animations/edited_aim_combat_ready_graph.dge</File>
+    <File md5="6B4338103039DFBD431A44C89DA198D6" import="1">Art/Animations/edited_aim_death_final_graph.dge</File>
+    <File md5="F9F109E1E43FD75DFC765D9B3A43CE48" import="1">Art/Animations/edited_aim_death_graph.dge</File>
+    <File md5="014FBFBCB17012BEC0B32D9FFDBF721E" import="1">Art/Animations/edited_aim_enter_bombard_defend_graph.dge</File>
+    <File md5="7A5A0ADFBBB05D6E4FB126383988B264" import="1">Art/Animations/edited_aim_enter_combat_ready_graph.dge</File>
+    <File md5="34488A641F9D948D865BBECF8B3878DF" import="1">Art/Animations/edited_aim_enter_fortify.dge</File>
+    <File md5="ADAECB630FF73EEFBBE3EE3661F1819C" import="1">Art/Animations/edited_aim_enter_sleep_civilian.dge</File>
+    <File md5="F245B80AAC985C0011FEE5CBF3FB25DF" import="1">Art/Animations/edited_aim_fidgets_graph.dge</File>
+    <File md5="65FED4E2E20D7512D6B5E92C1CD37EF7" import="1">Art/Animations/edited_aim_fortify_fidget_graph.dge</File>
+    <File md5="F758D65157483D32C6763F817B216937" import="1">Art/Animations/edited_aim_fortify_graph.dge</File>
+    <File md5="C2C8D0ADFA388980A03E814BF2B335F5" import="1">Art/Animations/edited_aim_fortify_leave_graph.dge</File>
+    <File md5="AD4E2A013238410D8FCE2666AEB1DC08" import="1">Art/Animations/edited_aim_fortify_to_idle_a.dge</File>
+    <File md5="EF6168FF0903555EDCBB9FD626CFB00F" import="1">Art/Animations/edited_aim_idle_graph.dge</File>
+    <File md5="268797759660DA55A0F792A966EB586B" import="1">Art/Animations/edited_aim_idle_offset_continue_true_graph.dge</File>
+    <File md5="C4D8B3EB164B5525B92514645521D0C3" import="1">Art/Animations/edited_aim_leave_bombard_defend_trans_idle_a_graph.dge</File>
+    <File md5="189E34C23C7A19F2C190E1ACB4212C91" import="1">Art/Animations/edited_aim_leave_combat_ready.dge</File>
+    <File md5="225D164523FE1270306005CCD71B075A" import="1">Art/Animations/edited_aim_melee_attacks.dge</File>
+    <File md5="71E511A38054110B5D9A23B311AC0104" import="1">Art/Animations/edited_aim_modern_ship_attacks.dge</File>
+    <File md5="BA0D234DE017F5CEB6DEF37CE7DFE384" import="1">Art/Animations/edited_aim_ms_attack_city_to_run.dge</File>
+    <File md5="75D8FBC3A2C4D56B1089F20A2E9D9DA1" import="1">Art/Animations/edited_aim_ms_attack_to_run_graph.dge</File>
+    <File md5="82C3CE94F7827159DEA80CCF8AAF5D9E" import="1">Art/Animations/edited_aim_ms_bombard_defend_loop_graph.dge</File>
+    <File md5="FF8A929D15C8ECE5089A806AFBC80C8E" import="1">Art/Animations/edited_aim_ms_civilian_activate_captured.dge</File>
+    <File md5="1AE83D5303F9671277D4FEC7F327A2BB" import="1">Art/Animations/edited_aim_ms_civilian_death_final.dge</File>
+    <File md5="0021307C276C3516A57BBADDAC07ACE7" import="1">Art/Animations/edited_aim_ms_civilian_enter_bombard_defend.dge</File>
+    <File md5="C3686411D2E96A715267F9A5C72A5EB1" import="1">Art/Animations/edited_aim_ms_combat_ready_graph.dge</File>
+    <File md5="FE5B902745DEE0860ECEE5BA421D141F" import="1">Art/Animations/edited_aim_ms_death_final_graph.dge</File>
+    <File md5="21659FCED7A08D6FB464A693D0E82597" import="1">Art/Animations/edited_aim_ms_death_graph.dge</File>
+    <File md5="B66FF4B10706BE666A916B917D14AC83" import="1">Art/Animations/edited_aim_ms_enter_bombard_defend_graph.dge</File>
+    <File md5="9B18015ACB470CD66C3294FDA203C27E" import="1">Art/Animations/edited_aim_ms_enter_combat_ready_graph.dge</File>
+    <File md5="FD1B5EABA624344B944CD37BD71DE110" import="1">Art/Animations/edited_aim_ms_enter_fortify.dge</File>
+    <File md5="2470ABA98F462C27DD3C1AC013BD3AC6" import="1">Art/Animations/edited_aim_ms_enter_sleep_civilian.dge</File>
+    <File md5="04680D47D3519A5FFB950F1147D7B1D4" import="1">Art/Animations/edited_aim_ms_fidgets_graph.dge</File>
+    <File md5="327CB90C3BCF5BAC71F77DA677997631" import="1">Art/Animations/edited_aim_ms_fortify_fidget_graph.dge</File>
+    <File md5="998F9D5F9FCAFE31E97022C5C50C67E8" import="1">Art/Animations/edited_aim_ms_fortify_graph.dge</File>
+    <File md5="39370F05801D7D017D605CE224EE11E7" import="1">Art/Animations/edited_aim_ms_fortify_leave_graph.dge</File>
+    <File md5="7BC464D9DF686D87145362DEE0F68A04" import="1">Art/Animations/edited_aim_ms_fortify_to_idle_a.dge</File>
+    <File md5="EF3E7C919600B18CDC0D6F1BCDD45F64" import="1">Art/Animations/edited_aim_ms_idle_graph.dge</File>
+    <File md5="2F7C2570D10BD4E5879F105F9BB3BC53" import="1">Art/Animations/edited_aim_ms_idle_offset_continue_true_graph.dge</File>
+    <File md5="7AAA31587E2E15A0B887A31C861D4B45" import="1">Art/Animations/edited_aim_ms_leave_bombard_defend_trans_idle_a_graph.dge</File>
+    <File md5="4BB9881AAB8B9F3571AA787BB89B4FF1" import="1">Art/Animations/edited_aim_ms_leave_combat_ready.dge</File>
+    <File md5="2937CE1A002CB18C85FA2E3E63221139" import="1">Art/Animations/edited_aim_ms_melee_attacks.dge</File>
+    <File md5="E538938BAD81B88082C8DF076514653E" import="1">Art/Animations/edited_aim_ms_modern_ship_attacks.dge</File>
+    <File md5="DBFC96AE4406957395EC439CEFF8584A" import="1">Art/Animations/edited_aim_ms_running_loop.dge</File>
+    <File md5="BD96EBE9953A41BD78D450DC26561AFC" import="1">Art/Animations/edited_aim_ms_run_no_charge_loop.dge</File>
+    <File md5="91A772D3D07C64329ED801632EB689C7" import="1">Art/Animations/edited_aim_ms_run_start_civilian.dge</File>
+    <File md5="C017AA3F2D83AAB3B6B939B6418071A3" import="1">Art/Animations/edited_aim_ms_start_running.dge</File>
+    <File md5="34D584D857E6CBA51D87EE2FD6950EC6" import="1">Art/Animations/edited_aim_ms_stop_running.dge</File>
+    <File md5="8D3450B63AF23F48CF9DEDC3B586B022" import="1">Art/Animations/edited_aim_ms_stop_running_civilian.dge</File>
+    <File md5="500F6DEDBDB767CAE8C964DBEE647459" import="1">Art/Animations/edited_aim_ms_transitions_for_idles.dge</File>
+    <File md5="A64E86033B61613B4F39979D5603E65F" import="1">Art/Animations/edited_aim_running_loop.dge</File>
+    <File md5="E38EAF3E95C835B93C7E7849A7F4F23B" import="1">Art/Animations/edited_aim_run_no_charge_loop.dge</File>
+    <File md5="9432853873B222F5AEF1CE53C1CD98DA" import="1">Art/Animations/edited_aim_run_start_civilian.dge</File>
+    <File md5="BCF1F945C0CBE7A1C9F62E5B46F84F99" import="1">Art/Animations/edited_aim_start_running.dge</File>
+    <File md5="7B0232A8BE345EB899FF221FBD7BDCFB" import="1">Art/Animations/edited_aim_stop_running.dge</File>
+    <File md5="38B813F99CCD01B77FB798D2AFE91571" import="1">Art/Animations/edited_aim_stop_running_civilian.dge</File>
+    <File md5="2506D6C118D6A9FB915723F731C95FD4" import="1">Art/Animations/edited_aim_transitions_for_idles.dge</File>
+    <File md5="E38F763EEDD8E5CA2320278CC1641F42" import="1">Art/Animations/edited_fx_triggers_antiair_vehicle_1gun.ftsxml</File>
+    <File md5="1091C411BFCA66D5EE74CEFFD6EE64DC" import="1">Art/Animations/edited_fx_triggers_antiair_vehicle_2gun.ftsxml</File>
+    <File md5="948F20768997973457FAD6CF0F58645E" import="1">Art/Animations/edited_fx_triggers_antiair_vehicle_3gun.ftsxml</File>
+    <File md5="76CCDC691B5CBE0C4F3A85BF0E796AA5" import="1">Art/Animations/edited_fx_triggers_antiair_vehicle_4gun.ftsxml</File>
+    <File md5="EDA5989385F1C83D85AD44E2B8028A1E" import="1">Art/Animations/edited_fx_triggers_artillery.ftsxml</File>
+    <File md5="AB180DC6BFF8E18757D23D554F80784A" import="1">Art/Animations/edited_fx_triggers_battleship.ftsxml</File>
+    <File md5="15D16F16B2DA12C59E1DB7565EBAC0ED" import="1">Art/Animations/edited_fx_triggers_battleship_4turret.ftsxml</File>
+    <File md5="57B853C5D7F32E9A1000E2F1341916A0" import="1">Art/Animations/edited_fx_triggers_Cruiser.ftsxml</File>
+    <File md5="6E0AFDF33543EE37A4770E8903EF3DCB" import="1">Art/Animations/edited_fx_triggers_destroyer.ftsxml</File>
+    <File md5="206D2B57E712C46A9B2B06BC024BA5F4" import="1">Art/Animations/edited_fx_triggers_EarlyJet.ftsxml</File>
+    <File md5="DE8146AC44DE6C704F0728782C1AE500" import="1">Art/Animations/edited_fx_triggers_EarlyTank_1gun.ftsxml</File>
+    <File md5="609CE0B64FB4B5781695009F0D913A51" import="1">Art/Animations/edited_fx_triggers_EarlyTank_2gun.ftsxml</File>
+    <File md5="6903919CC91F1C38BC07B661FDCF73AB" import="1">Art/Animations/edited_fx_triggers_fighter_2Propellers.ftsxml</File>
+    <File md5="57E688AF2606E958CA088BD229D43F5B" import="1">Art/Animations/edited_fx_triggers_infantry.ftsxml</File>
+    <File md5="5B811AF5596286D7B6DAD0FE8E8FA53B" import="1">Art/Animations/edited_fx_triggers_jetfighter.ftsxml</File>
+    <File md5="DD04F56BC976D1CC6D925C1677DCF2A2" import="1">Art/Animations/edited_fx_triggers_Katyusha.ftsxml</File>
+    <File md5="A08730646EFA18C9E3385EE7D59EA9DC" import="1">Art/Animations/edited_fx_triggers_modernarmor.ftsxml</File>
+    <File md5="6E33E758B853E1114BB487111B8FA075" import="1">Art/Animations/edited_fx_triggers_paratrooper.ftsxml</File>
+    <File md5="212745C0D1059F32FAC334A46B790713" import="1">Art/Animations/edited_fx_triggers_paratrooper_mg.ftsxml</File>
+    <File md5="108FD3B4BAAB4A605BF70CCD44F20E8B" import="1">Art/Animations/edited_fx_triggers_tank.ftsxml</File>
+    <File md5="2B8DD37B99816431055263F820529E18" import="1">Art/Animations/edited_fx_triggers_tank_lightfire.ftsxml</File>
+    <File md5="2C9B80EF7FD70EFAA250F616A4316DC2" import="1">Art/Animations/edited_fx_triggers_tank_mg_1gun.ftsxml</File>
+    <File md5="CCEE19B5A0E7AE186838E1A5A0EE0D33" import="1">Art/Animations/edited_fx_triggers_tank_mg_2gun.ftsxml</File>
+    <File md5="B233D27FC1FA1DB1127E263DC20D30DB" import="1">Art/Animations/edited_mechanized_aim_state_01.fsmxml</File>
+    <File md5="75C5BA4CEC139C9EAFA47AE912EAB3EC" import="1">Art/Animations/edited_modern_ship_aim_state_01.fsmxml</File>
+    <File md5="186ECA3DB8A9C51EFD1CF9C3616F40F9" import="1">Art/Graphics/M4A2(76)W_Sherman_IIIA.fxsxml</File>
+    <File md5="D50F5EF38267CEFCF90F5D6682A1749F" import="1">Art/Graphics/M4A2(76)W_Sherman_IIIA.gr2</File>
+    <File md5="0E14F0AA7092EDDE44D8B068A4E875AC" import="1">Art/Graphics/M4A2(76)W_Sherman_IIIA.dds</File>
+    <File md5="AA8450939780B7052BC04EACBE046AC2" import="1">Art/Graphics/P-51_Mustang.dds</File>
+    <File md5="CACEEDE48E7C6800465A057FA4653330" import="1">Art/Graphics/P-51_Mustang.fxsxml</File>
+    <File md5="EFF0901B7C60214F492F3B0F54B969F6" import="1">Art/Graphics/P-51_Mustang.gr2</File>
+    <File md5="456AB207DE72FF205747336C468C43A4" import="1">Art/Graphics/SV_Mustang.dds</File>
+    <File md5="0F7681CD228F3888527A2310A3C2E59F" import="1">Art/Graphics/SV_Sherman.dds</File>
+    <File md5="687C44D8570D889355BC7D421CC414C9" import="1">Art/IconAtlas/JFD_AmericaRooseveltAlphaAtlas_128.dds</File>
+    <File md5="FD8928A46156BC9A937C40F9A5CBF4EE" import="1">Art/IconAtlas/JFD_AmericaRooseveltAlphaAtlas_16.dds</File>
+    <File md5="47DBE4C816B66B8791ED344665079213" import="1">Art/IconAtlas/JFD_AmericaRooseveltAlphaAtlas_22.dds</File>
+    <File md5="4CF69EF5673CDFBA089CA60D7A29E0E7" import="1">Art/IconAtlas/JFD_AmericaRooseveltAlphaAtlas_24.dds</File>
+    <File md5="080F8E2ED68A2F25A245125347FDDBF0" import="1">Art/IconAtlas/JFD_AmericaRooseveltAlphaAtlas_32.dds</File>
+    <File md5="FA49C3914AEF10A26C35E1FAC82A76D0" import="1">Art/IconAtlas/JFD_AmericaRooseveltAlphaAtlas_45.dds</File>
+    <File md5="528940E84F38AF9C5FA4A3D7539BA0DE" import="1">Art/IconAtlas/JFD_AmericaRooseveltAlphaAtlas_48.dds</File>
+    <File md5="A6538E8FC3A64EDF14423DDC4C9047BD" import="1">Art/IconAtlas/JFD_AmericaRooseveltAlphaAtlas_64.dds</File>
+    <File md5="4B7FE6D65A5CCD61B98FB6CE72B701D7" import="1">Art/IconAtlas/JFD_AmericaRooseveltAlphaAtlas_80.dds</File>
+    <File md5="6237390163C7738B5C2AADEBCA36EEC4" import="1">Art/IconAtlas/JFD_AmericaRooseveltAtlas_128.dds</File>
+    <File md5="15037170DCCB5062E469B7077DCDF50C" import="1">Art/IconAtlas/JFD_AmericaRooseveltAtlas_256.dds</File>
+    <File md5="4B05062C05B84081C58A02E66AD60775" import="1">Art/IconAtlas/JFD_AmericaRooseveltAtlas_32.dds</File>
+    <File md5="588A2910C97778586248FD810424BFA7" import="1">Art/IconAtlas/JFD_AmericaRooseveltAtlas_45.dds</File>
+    <File md5="A8F381316231F154F1ADF02FCD18E1F8" import="1">Art/IconAtlas/JFD_AmericaRooseveltAtlas_64.dds</File>
+    <File md5="B0682804C00AA82CF6DAB7EF9DFF31A7" import="1">Art/IconAtlas/JFD_AmericaRooseveltAtlas_80.dds</File>
+    <File md5="04BFF35C38418FAE42E90692B39ADF8E" import="1">Art/IconAtlas/JFD_AmericaRooseveltForVPAtlas_128.dds</File>
+    <File md5="6F496FFF7E9907D00AD45869451076EE" import="1">Art/IconAtlas/JFD_AmericaRooseveltForVPAtlas_256.dds</File>
+    <File md5="851EC2DE7F9218D532965858886D77CA" import="1">Art/IconAtlas/JFD_AmericaRooseveltForVPAtlas_45.dds</File>
+    <File md5="46E22776B4A2BF3F35E441704049D454" import="1">Art/IconAtlas/JFD_AmericaRooseveltForVPAtlas_64.dds</File>
+    <File md5="51E81A59CBF00C4FE5593E6CD8A107C6" import="1">Art/IconAtlas/JFD_AmericaRooseveltForVPAtlas_80.dds</File>
+    <File md5="0928E36DECFD13B9EC0967B54DF36968" import="1">Art/IconAtlas/JFD_MustangUnitFlag_32.dds</File>
+    <File md5="8774B7A0EC4886E5558D124ADB6D1B30" import="1">Art/IconAtlas/JFD_ShermanUnitFlag_32.dds</File>
+    <File md5="51F090B992D116DFE6B54881284B37CA" import="1">Art/Map/AmericaRooseveltMap512.dds</File>
+    <File md5="76E5AA8E3BA7D9FAA3CADFAE3CB3B948" import="1">Art/Map/DOM_Roosevelt.dds</File>
+    <File md5="DA56AF66B12514BE2B9F7871A9BBE82A" import="1">Audio/Roosevelt_Peace.mp3</File>
+    <File md5="87CECBE9F07B33DCA8F126C9FF885385" import="1">Audio/Roosevelt_War.mp3</File>
+    <File md5="6265B014EE4A0489C37AC3D82C92AAA6" import="0">Changes.txt</File>
+    <File md5="6097D0C67565587B844D6E5DAAEEFBBD" import="0">Core/JFD_AmericaRoosevelt_ArtDefines.sql</File>
+    <File md5="0083D64291D34CC0C02BE32DB2BA4886" import="0">Core/JFD_AmericaRoosevelt_GameDefines_Events.sql</File>
+    <File md5="4CC162A0269729D1FBD40344E09DB2C6" import="0">Core/JFD_AmericaRoosevelt_GameDefines.sql</File>
+    <File md5="02252A9B87CFABB7575E5158EFD8F400" import="0">Core/JFD_AmericaRoosevelt_GameDefines_Diplomacy.sql</File>
+    <File md5="88F06561A8D746F0C89237004676D994" import="0">Core/JFD_AmericaRoosevelt_GameDefines_ModSupport.sql</File>
+    <File md5="0FCEDD86970D8C92F3AA1F1A9A471044" import="0">Core/JFD_AmericaRoosevelt_GameText.xml</File>
+    <File md5="7242630F1FA891E313ACB9D7B64805F7" import="0">Core/JFD_AmericaRoosevelt_GameText_Diplomacy.xml</File>
+    <File md5="B3DE337969C73E5189128FDD90CCEBE0" import="0">Core/JFD_AmericaRoosevelt_GameText_ModSupport.xml</File>
+    <File md5="FC6E117C75835973F759656BB4F6EF97" import="0">DeleteMissingReferences.xml</File>
+    <File md5="33CDAAF8513656764B083E52BF32D8FA" import="1">Lua/JFD_AmericaRoosevelt_Decisions.lua</File>
+    <File md5="33B367B6004DF5245ECC31F824D99C01" import="1">Lua/JFD_AmericaRoosevelt_Events.lua</File>
+    <File md5="3B7B1EE92949FC3B7B9308074F036BEB" import="1">Lua/Utilities/NewSaveUtils.lua</File>
+    <File md5="2A233964EFA3D46B1EB267785E5C8E1A" import="1">Lua/Utilities/PlotIterators.lua</File>
+  </Files>
+  <Actions>
+    <OnModActivated>
+      <UpdateDatabase>Core/JFD_AmericaRoosevelt_ArtDefines.sql</UpdateDatabase>
+      <UpdateDatabase>Core/JFD_AmericaRoosevelt_GameDefines.sql</UpdateDatabase>
+      <UpdateDatabase>Core/JFD_AmericaRoosevelt_GameDefines_Diplomacy.sql</UpdateDatabase>
+      <UpdateDatabase>Core/JFD_AmericaRoosevelt_GameDefines_ModSupport.sql</UpdateDatabase>
+      <UpdateDatabase>Core/JFD_AmericaRoosevelt_GameText.xml</UpdateDatabase>
+      <UpdateDatabase>Core/JFD_AmericaRoosevelt_GameText_Diplomacy.xml</UpdateDatabase>
+      <UpdateDatabase>Core/JFD_AmericaRoosevelt_GameText_ModSupport.xml</UpdateDatabase>
+      <UpdateDatabase>Core/JFD_AmericaRoosevelt_GameDefines_Events.sql</UpdateDatabase>
+      <UpdateDatabase>DeleteMissingReferences.xml</UpdateDatabase>
+    </OnModActivated>
+  </Actions>
+</Mod>
